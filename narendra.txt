@@ -1,4 +1,0 @@
-Name: Narendra
-Role: DevOps Engineer
-Skills: Linux, AWS, Git, Ansible, Docker
-Project: Git Practical
